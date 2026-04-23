@@ -1,0 +1,76 @@
+.header{
+    background-color:lightyellow;
+    color:black;
+    height:100px;
+    line-height:100px;
+}
+
+.mainbody{
+    background-color:rgba(131, 236, 131, 0.559)
+
+}
+body{
+    background-color:pink;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: black;
+}
+
+img{
+    display:block;
+    margin-left:auto;
+    margin-right:auto;
+    width:60%;
+}
+
+.footer{
+    background-color:lightblue;
+    color:white;
+    height:25px;
+    line-height:25px;
+    position:fixed;
+    bottom:0px;
+    right:0px;
+    left:0px;
+}
+.common{
+    text-align:center;
+}
+
+nav{
+    background-color: lightblue;
+    padding: 10px;
+    overflow: hidden;
+}
+
+nav a{
+    float:left;
+    padding: 10px;
+    color:#333;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    background-color: lightyellow
+}
+ol {
+    display: inline-block;
+    text-align: left;
+}
+ol > li {
+    font-weight: bold;
+}
+ul > li{
+    font-weight: normal;
+}
+a {
+    display: block;
+    text-align: center;
+}
+.backToTop {
+    display: block;
+    text-align: center;
+    margin-bottom: 60px;
+    color: purple;
+}
